@@ -1,0 +1,27 @@
+{
+  "stakers": {
+    "5TrSjNpXcMCePjbYBUNbifdMedkUpjZtadHrJUfpDi4E": {
+      "balance": 0,
+      "lastClaimTimestamp": 1767808951641,
+      "pendingRewards": 0,
+      "transactions": [
+        {
+          "type": "STAKE",
+          "amount": 0.001,
+          "signature": "2SwBWBiD52AP6fV1FqL2Lv5BDDpxLvTBBYkt8ns5VnH9PTgRpspo7HPRstqjKP67TfEemVQDDif9AqcfNmNBoVWR",
+          "timestamp": 1767808940901
+        },
+        {
+          "type": "UNSTAKE",
+          "amount": 0.001,
+          "timestamp": 1767808948107
+        },
+        {
+          "type": "CLAIM",
+          "amount": 7.206000000000001e-8,
+          "timestamp": 1767808951641
+        }
+      ]
+    }
+  }
+}
